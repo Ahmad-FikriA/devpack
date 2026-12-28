@@ -1,0 +1,132 @@
+[
+  {
+    "name": "Setup Git and Essentials",
+    "tools": [
+      {
+        "name": "Git",
+        "binary": "git",
+        "brewPackage": "git",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "GitHub CLI",
+        "binary": "gh",
+        "brewPackage": "gh",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "jq (JSON tool)",
+        "binary": "jq",
+        "brewPackage": "jq",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "curl",
+        "binary": "curl",
+        "brewPackage": "curl",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "ripgrep",
+        "binary": "rg",
+        "brewPackage": "ripgrep",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "VS Code",
+        "binary": "code",
+        "brewPackage": "visual-studio-code",
+        "cask": true,
+        "appPath": "/Applications/Visual Studio Code.app",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "Antigravity IDE",
+        "binary": "agy",
+        "brewPackage": "antigravity",
+        "cask": true,
+        "appPath": "/Applications/Antigravity IDE.app",
+        "versionArgs": ["--version"]
+      }
+    ]
+  },
+  {
+    "name": "Frontend",
+    "tools": [
+      {
+        "name": "Node.js",
+        "binary": "node",
+        "brewPackage": "node",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "npm",
+        "binary": "npm",
+        "brewPackage": "node",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "pnpm",
+        "binary": "pnpm",
+        "brewPackage": "pnpm",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "Yarn",
+        "binary": "yarn",
+        "brewPackage": "yarn",
+        "versionArgs": ["--version"]
+      }
+    ]
+  },
+  {
+    "name": "Backend & Go",
+    "tools": [
+      {
+        "name": "Go",
+        "binary": "go",
+        "brewPackage": "go",
+        "versionArgs": ["version"]
+      },
+      {
+        "name": "golangci-lint",
+        "binary": "golangci-lint",
+        "brewPackage": "golangci-lint",
+        "versionArgs": ["version"]
+      },
+      {
+        "name": "PostgreSQL",
+        "binary": "psql",
+        "brewPackage": "postgresql@16",
+        "versionArgs": ["--version"]
+      }
+    ]
+  },
+  {
+    "name": "Containers",
+    "tools": [
+      {
+        "name": "Docker Desktop",
+        "binary": "docker",
+        "brewPackage": "docker",
+        "cask": true,
+        "appPath": "/Applications/Docker.app",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "LazyDocker",
+        "binary": "lazydocker",
+        "brewPackage": "lazydocker",
+        "versionArgs": ["--version"]
+      },
+      {
+        "name": "OrbStack",
+        "binary": "orbctl",
+        "brewPackage": "orbstack",
+        "cask": true,
+        "appPath": "/Applications/OrbStack.app",
+        "versionArgs": ["version"]
+      }
+    ]
+  }
+]

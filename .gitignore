@@ -1,0 +1,7 @@
+# Compiled binaries
+/devpack
+/devpack-ci
+*.exe
+
+# macOS
+.DS_Store
